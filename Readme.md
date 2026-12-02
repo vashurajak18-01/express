@@ -3,7 +3,7 @@
 
 ***__Fast__, __unopinionated__, __minimalist web framework__ for __[Node.js](https://nodejs.org).__****
 
-***__This __project__ *_has a_** _[Code of Conduct].__***
+***__This __project__ *_has a_** [Code of Conduct].__***
 
 ## **___The Table of contents___**
 
